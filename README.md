@@ -65,6 +65,4 @@ Datadog documentation is the authority for product behavior. Links point to offi
 Fork or copy the course for internal learning; add your team's approved service examples without secrets or personal data. When editing product details, link the exact official documentation page and label anything that is plan-, region-, or version-dependent. Do not add screenshots unless captured from an authorized account and reviewed for sensitive information.
 
 ### 📌 Author
-[](https://github.com/PradipGavhankar/Apna-DevOps-Roadmap-Terraform-se-Ansible-tak/blob/main/02-Terraform-PreRequisites-Basics-%E0%A4%9F%E0%A5%87%E0%A4%B0%E0%A4%BE%E0%A4%AB%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AE-%E0%A4%AC%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8/README.md#-author)
-**Pradip Gavhankar**
 *DevOps | Cloud | DevSecOps | FinOps Learning Journey*
